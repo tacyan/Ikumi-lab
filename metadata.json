@@ -1,0 +1,7 @@
+{
+  "name": "LandmarkAR",
+  "description": "An AR-style photo tourism app that recognizes landmarks, fetches their history, and provides an audio narration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
